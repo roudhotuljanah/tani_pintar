@@ -1,0 +1,47 @@
+name: tani_pintar
+description: Aplikasi Smart Farming dengan On-Device Machine Learning
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ">=3.4.3 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  get_it: ^8.0.0
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  shared_preferences: ^2.3.2
+  camera: ^0.11.0
+  image_picker: ^1.2.4
+  tflite_flutter: ^0.12.1
+  image: ^4.2.0
+  intl: ^0.19.0
+  path_provider: ^2.1.3
+  uuid: ^4.5.1
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo_tani_pintar.jpg"
+  min_sdk_android: 21
+  adaptive_icon_background: "#2E7D32" # Warna hijau khas Tani Pintar
+  adaptive_icon_foreground: "assets/images/logo_tani_pintar.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/models/
+    - assets/labels/
+    - assets/data/

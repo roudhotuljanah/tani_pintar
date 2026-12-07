@@ -1,0 +1,19 @@
+[
+  {
+    "diseaseId": "d001",
+    "plantName": "Padi",
+    "diseaseName": "Bercak Daun Bakteri",
+    "scientificName": "Xanthomonas oryzae",
+    "symptoms": "Bercak coklat pada daun, daun menguning dan mengering.",
+    "cause": "Bakteri Xanthomonas oryzae.",
+    "recommendations": [
+      {
+        "recommendationId": "r001",
+        "diseaseId": "d001",
+        "type": "organik",
+        "description": "Pisahkan tanaman terinfeksi, semprot ekstrak daun sirih.",
+        "severity": "sedang"
+      }
+    ]
+  }
+]

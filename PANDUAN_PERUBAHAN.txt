@@ -1,0 +1,23 @@
+===========================================================
+TANI PINTAR v1.0.1 - PEMBENAHAN KODE LENGKAP (10 BUG FIXED)
+===========================================================
+
+Project ini telah disempurnakan dan 10 Bug yang teridentifikasi telah diperbaiki secara tuntas:
+
+1. BUG-01 (Password Salah)     : Diperbaiki pada auth_remote_datasource.dart & AuthProvider dengan validasi password ketat.
+2. BUG-02 (Email Belum Daftar) : Diperbaiki pada login_page.dart & auth_remote_datasource.dart dengan validasi ketersediaan akun.
+3. BUG-03 (Filter Non-Daun)    : Diperbaiki pada ml_service.dart dengan modul analisis piksel vegetasi tanaman.
+4. BUG-04 (Pesan "Salah Scan") : Diperbaiki pada scan_screen.dart & detection_provider.dart dengan pemicu dialog Pop-up "Kamu Salah Scan".
+5. BUG-05 (Akurasi ML Sering Salah): Diperbaiki pada ml_service.dart & disease_catalog.dart dengan penyesuaian confidence threshold (70%).
+6. BUG-06 (Ensiklopedia Sedikit): Diperbaiki pada disease_catalog.dart dengan penambahan rekomendasi organik & kimiawi yang komprehensif.
+7. BUG-07 (Riwayat Unclickable): Diperbaiki pada history_screen.dart dengan menambahkan rute onTap ke ResultScreen.
+8. BUG-08 (Bercak Daun Padi/Cabai): Diperbaiki pada disease_catalog.dart dengan menyertakan spesimen Bercak Daun Cercospora (Cabai) & Xanthomonas/Helminthosporium (Padi).
+9. BUG-09 (Sub-menu Profil)     : Diperbaiki pada profile_screen.dart dengan rute navigasi dan dialog informasi interaktif.
+10. BUG-10 (Logout Sesi)        : Diperbaiki pada profile_screen.dart & auth_remote_datasource.dart dengan pembersihan Shared Preferences dan reset route login.
+
+CARA JALANKAN PROJECT:
+1. Ekstrak file zip ini ke folder project Flutter kalian.
+2. Jalankan perintah di terminal:
+   flutter clean
+   flutter pub get
+   flutter run
