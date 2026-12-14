@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+
+import '../../data/models/disease_model.dart';
 import '../../presentation/screens/auth/login_screen.dart';
 import '../../presentation/screens/auth/register_screen.dart';
-import '../../presentation/screens/encyclopedia/encyclopedia_screen.dart';
-import '../../presentation/screens/history/history_screen.dart';
+import '../../presentation/screens/encyclopedia/disease_detail_screen.dart';
 import '../../presentation/screens/home/home_screen.dart';
-import '../../presentation/screens/profile/profile_screen.dart';
+import '../../presentation/screens/scan/recommendation_screen.dart';
+import '../../presentation/screens/splash_screen.dart';
 import '../../presentation/screens/scan/result_screen.dart';
 import '../../presentation/screens/scan/scan_screen.dart';
 import 'app_routes.dart';
@@ -13,6 +15,11 @@ class AppRouter {
   static Route<dynamic> generateRoute(RouteSettings settings) {
     switch (settings.name) {
       case AppRoutes.splash:
+        return MaterialPageRoute(
+          builder: (_) => const SplashScreen(),
+          settings: settings,
+        );
+
       case AppRoutes.login:
         return MaterialPageRoute(
           builder: (_) => const LoginScreen(),
@@ -25,7 +32,11 @@ class AppRouter {
           settings: settings,
         );
 
+      // Tab Riwayat / Ensiklopedia / Profil berada di dalam HomeScreen.
       case AppRoutes.home:
+      case AppRoutes.history:
+      case AppRoutes.encyclopedia:
+      case AppRoutes.profile:
         return MaterialPageRoute(
           builder: (_) => const HomeScreen(),
           settings: settings,
@@ -38,28 +49,24 @@ class AppRouter {
         );
 
       case AppRoutes.result:
-      case AppRoutes.recommendation:
-      case AppRoutes.diseaseDetail:
         return MaterialPageRoute(
           builder: (_) => const ResultScreen(),
           settings: settings,
         );
 
-      case AppRoutes.profile:
+      case AppRoutes.recommendation:
         return MaterialPageRoute(
-          builder: (_) => const ProfileScreen(),
+          builder: (_) => const RecommendationScreen(),
           settings: settings,
         );
 
-      case AppRoutes.history:
+      case AppRoutes.diseaseDetail:
         return MaterialPageRoute(
-          builder: (_) => const HistoryScreen(),
-          settings: settings,
-        );
-
-      case AppRoutes.encyclopedia:
-        return MaterialPageRoute(
-          builder: (_) => const EncyclopediaScreen(),
+          builder: (_) => DiseaseDetailScreen(
+            disease: settings.arguments is DiseaseModel
+                ? settings.arguments as DiseaseModel
+                : null,
+          ),
           settings: settings,
         );
 

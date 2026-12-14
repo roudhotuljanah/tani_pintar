@@ -30,13 +30,13 @@ dev_dependencies:
   flutter_lints: ^4.0.0
   flutter_launcher_icons: ^0.14.3
 
-flutter_launcher_icons:
+flutter_launcher_icons: 
   android: "launcher_icon"
-  ios: true
+  ios: false
   image_path: "assets/images/logo_tani_pintar.jpg"
   min_sdk_android: 21
-  adaptive_icon_background: "#2E7D32" # Warna hijau khas Tani Pintar
-  adaptive_icon_foreground: "assets/images/logo_tani_pintar.jpg"
+  adaptive_icon_background: "#2E7D32"
+  adaptive_icon_foreground: "assets/images/logo_tani_pintar.jpg"  
 
 flutter:
   uses-material-design: true
@@ -45,3 +45,5 @@ flutter:
     - assets/models/
     - assets/labels/
     - assets/data/
+    - assets/model.tflite
+    - assets/labels.txt

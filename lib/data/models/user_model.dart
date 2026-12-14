@@ -36,4 +36,26 @@ class UserModel {
       'createdAt': createdAt.toIso8601String(),
     };
   }
+factory UserModel.fromMap(Map<String, dynamic> map) {
+    DateTime parsedDate;
+    final rawDate = map['createdAt'] ?? map['created_at'];
+    if (rawDate is DateTime) {
+      parsedDate = rawDate;
+    } else if (rawDate is int) {
+      parsedDate = DateTime.fromMillisecondsSinceEpoch(rawDate);
+    } else if (rawDate is String && rawDate.isNotEmpty) {
+      parsedDate = DateTime.tryParse(rawDate) ?? DateTime.now();
+    } else {
+      parsedDate = DateTime.now();
+    }
+
+    return UserModel(
+      userId: (map['userId'] ?? map['id'] ?? '').toString(),
+      name: (map['name'] ?? '').toString(),
+      email: (map['email'] ?? '').toString(),
+      role: (map['role'] ?? 'user').toString(),
+      createdAt: parsedDate,
+    );
+  }
+  
 }

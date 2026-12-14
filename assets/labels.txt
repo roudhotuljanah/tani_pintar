@@ -1,0 +1,14 @@
+belalang
+bercak_daun
+cecopet
+karat_daun
+kumbang_daun
+kumbang_kepik
+kutu_aphids
+normal
+sclerotium
+thrips
+ulat_grayak
+ulat_penggulung
+virus_belang
+virus_mosaik
