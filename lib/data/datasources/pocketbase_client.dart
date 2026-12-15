@@ -38,7 +38,7 @@ class PocketBaseClient {
 
   static final PocketBaseClient instance = PocketBaseClient._();
 
-  static const String defaultBaseUrl = 'http://192.168.123.19:8090';
+  static const String defaultBaseUrl = 'http://192.168.1.100:8090';
 
   String baseUrl = defaultBaseUrl;
   String? token;
